@@ -20,6 +20,7 @@ This project is part of my journey into computer vision and deep learning. Rathe
 - Git
 
 ## Project Structure
+```text
 realtime-hand-gesture-recognition/
 │
 ├── src/
@@ -29,44 +30,55 @@ realtime-hand-gesture-recognition/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-
+```
 
 ## Installation
+Clone the repository
 
-Clone the repository:
+```bash
 git clone https://github.com/Astu-oss/realtime-hand-gesture-recognition.git
-
-Move into the project folder:
+```
+Move into the project folder
+```bash
 cd realtime-hand-gesture-recognition
-
-Create a virtual environment:
+```
+Create a virtual environment
+```bash
 python -m venv .venv
-
-Activate it:
-### Windows
+```
+Activate it (Windows)
+```powershell
 .venv\Scripts\activate
-
-Install dependencies:
+```
+Install dependencies
+```bash
 pip install -r requirements.txt
-
-
-Run the project:
+```
+Run the project
+```bash
 python src/gesture.py
+```
 
 ## How It Works
-The application follows a real-time computer vision pipeline:
-
+The application follows the following computer vision pipeline:
+```text
 Webcam
-    ↓
+   │
+   ▼
 OpenCV Frame Capture
-    ↓
+   │
+   ▼
 MediaPipe Palm Detection
-    ↓
+   │
+   ▼
 Hand Landmark Estimation
-    ↓
+   │
+   ▼
 21 Hand Landmarks
-    ↓
+   │
+   ▼
 Landmark Visualization
+```
 
 ## Current Status
 Webcam integration (Completed)
